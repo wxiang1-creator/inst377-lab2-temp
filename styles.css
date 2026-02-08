@@ -1,0 +1,53 @@
+/* Page 1 background */
+body {
+  background-color: #ffe4c4; 
+  font-family: Arial, sans-serif;
+}
+
+
+.field {
+  margin: 16px 0; /* margin */
+}
+
+.field label {
+  font-size: 18px; 
+  display: block;
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 8px;
+  width: 260px;
+}
+
+
+.submit-btn {
+  background-color: black; 
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin-top: 16px; /* margin */
+  cursor: pointer;
+}
+
+/* hover */
+.submit-btn:hover {
+  background-color: #444; /* hover change color */
+}
+
+/* Page 2  */
+.thanks-page {
+  background-color: #ffd699;
+}
+
+/* h1  */
+.center-text {
+  text-align: center;
+}
+
+/* picture 50%  */
+.center-img {
+  width: 50%;
+  display: block;
+  margin: 20px auto;
+}
